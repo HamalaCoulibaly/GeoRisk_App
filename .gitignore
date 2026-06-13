@@ -1,0 +1,15 @@
+# Ignorer le fichier spécifique
+project.py
+
+# Ignorer l'environnement virtuel (très recommandé)
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+etc/
+share/
+
+# Ignorer les dossiers de cache des modèles
+catboost_info/
+__pycache__/
+*.py[cod]
